@@ -1,0 +1,1 @@
+var e=`/assets/about-hero-CnaC53AW.webp`;export{e as t};
